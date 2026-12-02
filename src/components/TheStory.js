@@ -1,14 +1,21 @@
 import React from 'react';
 import './TheStory.css';
 import BgVideo from '../videos/package.mp4';
+import Footeralter from './Footeralter';
 
 const Story = () => {
     return (
-        <><video autoplay='autoplay' loop width={300} height={200} >
-        <source src={BgVideo} type="video/mp4"/>
-      </video>
-      
-        <div className='story_container'>
+        <main className='story-page'>
+        <div className='story-video-wrap'>
+          <video autoPlay loop muted playsInline>
+            <source src={BgVideo} type="video/mp4"/>
+          </video>
+          <div className='story-video-overlay'>
+            <p>關於日星</p>
+            <h1>扎實製造，長久陪伴</h1>
+          </div>
+        </div>
+        <article className='story_container'>
             <div className='story_content'>
                 <h1>日星：像日光星光永遠保護</h1>
                 <br />
@@ -35,8 +42,9 @@ const Story = () => {
                 <p>展望未來，日星紙器將繼續堅持「真材實料，不偷工減料」的核心價值，為更多的客戶提供高品質的紙器產品。我們相信，只有不斷追求卓越，才能在競爭激烈的市場中立於不敗之地。我們期待與您一起，攜手共創更加美好的未來，讓日星紙器成為您信賴的合作伙伴。</p>
                 <br />
             </div>
-        </div>
-        </>
+        </article>
+        <Footeralter />
+        </main>
     );
 }
 

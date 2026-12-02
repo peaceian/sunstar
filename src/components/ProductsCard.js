@@ -9,7 +9,7 @@ const Products = ({ product }) => {
     return (
         <div className='card_col'>
             <div className="products_card">
-                <img src={product.thumbnail} class="card_thumb" alt="..." />
+                <img src={product.thumbnail} className="card_thumb" alt={`${product.title} 紙箱`} />
                 <div className="card_body">
                     <h4 className="card_title">{product.title}</h4>
                     <h5 className='card_title'>{product.description}</h5>

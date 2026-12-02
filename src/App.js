@@ -12,6 +12,7 @@ import Locate from './components/pages/Locate.js';
 import Story from './components/TheStory.js';
 import LineSocial from './components/LineSocial.js';
 import CartonIntro from './components/CartonIntro.js';
+import BoxCalculator from './components/pages/BoxCalculator.js';
 // import GPTProductDetail from './components/GPTproductdetail.jsx';
 function App() {
   return (
@@ -27,6 +28,7 @@ function App() {
           <Route path='/story' extra element={<Story/>}/>
           <Route path='/linesocial' extra element={<LineSocial/>}/>
           <Route path='/cartonintro' extra element={<CartonIntro/>}/>
+          <Route path='/calculator' exact element={<BoxCalculator/>}/>
           {/* <Route path='/cart' exact element={<Cart/>}/> */}
           {/* <Route path='/sign-up' exact element={<SignUp/>}/> */}
           {/* <Route path='/GPTproductdetail/:id' element={<GPTProductDetail/>}/> */}

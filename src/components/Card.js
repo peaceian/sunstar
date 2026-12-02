@@ -4,8 +4,11 @@ import './Card.css';
 
 function Card() {
     return (
-        <div className='cards'>
-            <h1>日星為大眾服務</h1>
+        <section className='cards'>
+            <div className='cards__heading'>
+                <p>認識日星</p>
+                <h1>為您的產品找到合適的包裝</h1>
+            </div>
             <div className='cards__container'>
                 <div className='cards__wrapper'>
                     <ul className='cards__items'>
@@ -20,6 +23,12 @@ function Card() {
                             text="紙板的種類"
                             label="材料介紹"
                             path="/cartonintro"
+                        />
+                        <CardItem
+                            src="images/boxitem.png"
+                            text="尺寸計算"
+                            label="線上工具"
+                            path="/calculator"
                         />
                     </ul>
                     <ul className='cards__items'>
@@ -44,7 +53,7 @@ function Card() {
                     </ul>
                 </div>
             </div>
-        </div>
+        </section>
     )
 }
 

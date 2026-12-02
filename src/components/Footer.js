@@ -29,7 +29,7 @@ function Footer() {
                         <h2>關於我們</h2>
                         <Link to='/story' >品牌故事</Link>
                         <Link to='/productlist'>產品列表</Link>
-                        <Link to='/cartoninfo'>紙板介紹</Link>
+                        <Link to='/cartonintro'>紙板介紹</Link>
                         {/* <Link to='/'>Investors</Link> */}
                         {/* <Link to='/services'>Terms of Service</Link> */}
                     </div>

@@ -2,9 +2,40 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    /* font-family: 'PT Sans', sans-serif; */
-    font-family: "Noto Serif HK";
+    font-family: "Noto Serif HK", "Noto Sans TC", sans-serif;
   }
+
+:root {
+  --ink: #172033;
+  --sun: #f2b84b;
+  --navy: #101827;
+  --paper: #f7f8fa;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+a,
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+input,
+textarea {
+  outline-offset: 3px;
+}
   
   .home,
   .services,

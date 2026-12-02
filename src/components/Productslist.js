@@ -7,7 +7,7 @@ import './Productslist.css';
 
 
 const Productslist = () => {
-    const [products, setProducts] = useState(Data.products);
+    const [products] = useState(Data.products);
     // const navigate = useNavigate();
     // const handleProductClick = (id) => {
     //     navigate(`/product/${id}`);
@@ -17,7 +17,7 @@ const Productslist = () => {
             <div className='product__list'>
                 {
                     products.map(p => (
-                        <Products product={p} />
+                        <Products key={p.id} product={p} />
                     ))
                 }
                 

@@ -1,23 +1,90 @@
 /* body{
     background-image: url('/public/images/spiral.jpg');
 } */
-.story_container{
-    max-width: fit-content;
-    width: 100%;
-    margin:0;
+.story-page {
+  background: #f7f8fa;
+  color: #172033;
 }
-.story_content{
-    width: 80%;
-    margin: 100px auto;
-    text-align:left;
+
+.story-video-wrap {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+  background: #101827;
 }
-.story_content>h1{
-    text-align: left;
-    font-size: 2.5rem;
+
+.story-video-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
-.story_content>h2{
-    font-size: 1.5rem;
+
+.story-video-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 48px max(24px, calc((100% - 1120px) / 2));
+  background: linear-gradient(180deg, rgba(16,24,39,0.08), rgba(16,24,39,0.78));
+  color: #fff;
 }
-.story_content>p{
-    font-size: 1.2rem;
+
+.story-video-overlay p {
+  margin-bottom: 8px;
+  color: #ffd98a;
+  font-weight: 800;
+}
+
+.story-video-overlay h1 {
+  color: #fff;
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+.story_container {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.story_content {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.story_content h1,
+.story_content h2,
+.story_content p {
+  color: #172033;
+}
+
+.story_content h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+.story_content h2 {
+  margin-top: 12px;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+}
+
+.story_content p {
+  margin: 10px 0 20px;
+  font-size: 1.05rem;
+  line-height: 2;
+}
+
+@media (max-width: 600px) {
+  .story-video-wrap {
+    height: 300px;
+  }
+
+  .story-video-overlay {
+    padding: 32px 20px;
+  }
+
+  .story_container {
+    padding: 48px 20px;
+  }
 }

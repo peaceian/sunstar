@@ -16,6 +16,7 @@
 .line_container{
     display: grid;
     place-items: center;
+    align-content: center;
     height: 300px;
 }
 .line_img{

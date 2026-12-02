@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import './Navbar.css';
 // import { CartContext } from '../features/ContextProvider';
 // import { Button } from './Button1.js';
@@ -33,14 +33,14 @@ function Navbar() {
           <Link to='/' className='navbar-logo' onClick={closeMobileMenu}>
             <img src="images/SunStar_/SunStar_6.png" alt='logo' width={140} height={130} style={{objectFit:'cover'}}/>{/* <i class="fa-solid fa-sun" /><i class="fa-solid fa-s" /><i class="fa-solid fa-u" /><i class="fa-solid fa-n" /><i class="fa-solid fa-s" /><i class="fa-solid fa-t" /><i class="fa-solid fa-a" /><i class="fa-solid fa-r" /><i class="fa-solid fa-star" /> */}
           </Link>
-          <div className='menu-icon' onClick={handleClick}>
+          <button className='menu-icon' type='button' onClick={handleClick} aria-expanded={click} aria-label={click ? '關閉選單' : '開啟選單'}>
             <i className={click ? 'fas fa-times' : 'fas fa-bars'} />
-          </div>
+          </button>
           <ul className={click ? 'nav-menu active' : 'nav-menu'}>
             <li className='nav-item'>
-              <Link to='/' className='nav-links' onClick={closeMobileMenu}>
+              <NavLink to='/' end className={({ isActive }) => `nav-links${isActive ? ' active-link' : ''}`} onClick={closeMobileMenu}>
                 首頁
-              </Link>
+              </NavLink>
             </li>
             {/* <li className='nav-item'>
               <Link to='/product' className='nav-links' onClick={closeMobileMenu}>
@@ -48,24 +48,29 @@ function Navbar() {
               </Link>
             </li> */}
             <li className='nav-item'>
-              <Link to='/productlist' className='nav-links' onClick={closeMobileMenu}>
+              <NavLink to='/productlist' className={({ isActive }) => `nav-links${isActive ? ' active-link' : ''}`} onClick={closeMobileMenu}>
                 產品列表
-              </Link>
+              </NavLink>
             </li>
             <li className='nav-item'>
-              <Link to='/services' className='nav-links' onClick={closeMobileMenu}>
+              <NavLink to='/services' className={({ isActive }) => `nav-links${isActive ? ' active-link' : ''}`} onClick={closeMobileMenu}>
                 服務條款
-              </Link>
+              </NavLink>
             </li>
             <li className='nav-item'>
-              <Link to='/locate' className='nav-links' onClick={closeMobileMenu}>
+              <NavLink to='/calculator' className={({ isActive }) => `nav-links${isActive ? ' active-link' : ''}`} onClick={closeMobileMenu}>
+                尺寸計算
+              </NavLink>
+            </li>
+            <li className='nav-item'>
+              <NavLink to='/locate' className={({ isActive }) => `nav-links${isActive ? ' active-link' : ''}`} onClick={closeMobileMenu}>
                 廠房地點
-              </Link>
+              </NavLink>
             </li>
             <li className='nav-item'>
-              <Link to='/contact' className='nav-links' onClick={closeMobileMenu}>
+              <NavLink to='/contact' className={({ isActive }) => `nav-links${isActive ? ' active-link' : ''}`} onClick={closeMobileMenu}>
                 聯絡我們
-              </Link>
+              </NavLink>
             </li>
             {/* <li className='nav-item'>
               <Link to='/cart' className='nav-links' onClick={closeMobileMenu}>
