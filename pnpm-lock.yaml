@@ -35,7 +35,7 @@ importers:
     devDependencies:
       eslint-plugin-jest:
         specifier: 25.7.0
-        version: 25.7.0
+        version: 25.7.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@8.57.1(supports-color@8.1.1))(jest@27.5.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
       react-router-dom:
         specifier: ^6.23.1
         version: 6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
