@@ -37,6 +37,7 @@
     ]
   },
   "devDependencies": {
+    "eslint-plugin-jest": "25.7.0",
     "react-router-dom": "^6.23.1"
   }
 }
